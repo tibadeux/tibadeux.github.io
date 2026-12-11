@@ -1,22 +1,22 @@
-# Archivos para tu plantilla Jekyll (`academicpages`)
+# CV Digital y Página Personal — Gerardo Daniel López Montejo
 
-Esta carpeta contiene los archivos de contenido y configuración listos para integrar en tu repositorio `tibadeux.github.io` (basado en la plantilla `academicpages` que tienes respaldada en Google Drive), **sin modificar ni borrar** tu diseño estático ubicado en `../cv-digital-tibadeux/`.
+Sitio estático (HTML + CSS + JS puro, sin dependencias de compilación) diseñado para previsualización local y publicación directa en **GitHub Pages** (`https://tibadeux.github.io`).
 
-## Cómo usarlos
+## Estructura
+- `index.html` — Página principal con secciones de Perfil, Formación (incluyendo Licenciatura en Derecho UnADM y Doctorado en Geografía), Trayectoria, Proyectos Estratégicos, Publicaciones filtrables, Competencias y Contacto.
+- `assets/css/style.css` — Diseño editorial cartográfico con modo claro/oscuro y hoja de estilos `@media print` para exportar el CV a PDF desde el navegador.
+- `assets/js/main.js` — Cambio de tema, menú móvil y filtros de producción académica.
 
-1. Clona o abre tu repositorio `tibadeux.github.io` (o la copia de `academicpages` de tu Drive).
-2. Copia y reemplaza los siguientes archivos y carpetas desde esta carpeta:
-   - `_config.yml`
-   - `_data/navigation.yml`
-   - `_pages/about.md`
-   - `_pages/cv.md`
-   - `_publications/` (reemplaza los ejemplos de `academicpages` por estos `.md`)
-   - `_portfolio/` (reemplaza los ejemplos por estos `.md`)
-   - `_teaching/` (reemplaza los ejemplos por estos `.md`)
-   - `_talks/` (reemplaza los ejemplos por estos `.md`)
-3. Asegúrate de que tu foto `images/profile.png` siga en la carpeta `images/` del repositorio.
-4. Sube los cambios a GitHub (`git add . && git commit -m "Actualiza CV y perfil" && git push`) o previsualiza en local con:
+## Cómo previsualizar en local
+En tu terminal, dentro de esta carpeta, ejecuta:
 
 ```bash
-bundle exec jekyll serve
+python3 -m http.server 8000
 ```
+
+Luego abre `http://localhost:8000` en tu navegador.
+
+## Cómo subir a GitHub Pages
+1. Copia estos archivos a tu repositorio `tibadeux.github.io`.
+2. Reemplaza el enlace de LinkedIn en `index.html` con tu URL exacta (y opcionalmente reemplaza el monograma `GL` por tu fotografía).
+3. Haz `git add . && git commit -m "Actualiza CV digital" && git push origin main`.
