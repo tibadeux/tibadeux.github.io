@@ -1,22 +1,16 @@
-# main links links
+# Barra de navegación superior (academicpages)
 main:
   - title: "Publicaciones"
     url: /publications/
 
   - title: "Ponencias"
-    url: /talks/    
+    url: /talks/
 
-  - title: "Asignaturas"
-    url: /teaching/    
-    
+  - title: "Docencia"
+    url: /teaching/
+
   - title: "Proyectos"
     url: /portfolio/
-        
-  - title: "Blog Posts"
-    url: /year-archive/
-    
+
   - title: "CV"
     url: /cv/
-    
-  - title: "Guide"
-    url: /markdown/
